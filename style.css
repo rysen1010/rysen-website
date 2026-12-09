@@ -156,3 +156,9 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--navy-2);outline-
   .header-inner{gap:10px}
   dl{grid-template-columns:92px 1fr}
 }
+
+/* core product specs */
+.specs{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.specs li{position:relative;padding-left:22px;font-size:15px;color:#d3dbea}
+.specs li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:2px;background:var(--silver);transform:rotate(45deg)}
+.specs b{color:#fff}
