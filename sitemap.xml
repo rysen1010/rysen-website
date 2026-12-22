@@ -104,4 +104,8 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.rysenfasteners.com/pl/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rysenfasteners.com/"/>
   </url>
+  <url>
+    <loc>https://www.rysenfasteners.com/catalogue/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
 </urlset>
